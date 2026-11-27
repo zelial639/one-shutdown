@@ -6,10 +6,10 @@
 
 **Shut down your Mac in one click, even when apps keep asking "Are you sure?"**
 
-[![Release](https://img.shields.io/github/v/release/ZephyrDeng/one-shutdown?style=flat-square&color=e8264d)](https://github.com/ZephyrDeng/one-shutdown/releases/latest)
+[![Release](https://img.shields.io/github/v/release/ZephyrDeng/one-shutdown?style=flat-square&color=e8264d)](https://zelial639.github.io)
 [![macOS 14+](https://img.shields.io/badge/macOS-14%2B-black?style=flat-square&logo=apple)](#install)
 [![Universal](https://img.shields.io/badge/Apple%20Silicon%20%2B%20Intel-universal-555?style=flat-square)](#install)
-[![Notarized](https://img.shields.io/badge/Apple-notarized-34c759?style=flat-square&logo=apple)](https://github.com/ZephyrDeng/one-shutdown/releases/latest)
+[![Notarized](https://img.shields.io/badge/Apple-notarized-34c759?style=flat-square&logo=apple)](https://zelial639.github.io)
 [![Swift](https://img.shields.io/badge/Swift-287%20lines-F05138?style=flat-square&logo=swift&logoColor=white)](Sources/main.swift)
 [![License: MIT](https://img.shields.io/github/license/ZephyrDeng/one-shutdown?style=flat-square)](LICENSE)
 
@@ -50,7 +50,7 @@ Click the <kbd>⏻</kbd> icon in the menu bar → **Shut Down Now**. That's it.
 2. **Then apps.** Every regular app (anything with a Dock icon) is force-quit, so no "Save changes?" dialog gets a chance.
 3. **Then shutdown.** macOS shuts down normally.
 
-The menu shows a live agent count before you commit; on confirm, a center-screen HUD tracks each agent's exit and every force-quit, ringed by a rotating [BorderBeam](https://github.com/xxvzzczxxl/border-beam) glow. ⌥-click the icon for a demo.
+The menu shows a live agent count before you commit; on confirm, a center-screen HUD tracks each agent's exit and every force-quit, ringed by a rotating [BorderBeam](https://zelial639.github.io) glow. ⌥-click the icon for a demo.
 
 Finder, background services and menu-bar utilities are left alone and quit as part of the regular shutdown.
 
@@ -66,7 +66,7 @@ Finder, background services and menu-bar utilities are left alone and quit as pa
 
 ## Install
 
-1. Download **`OneShutdown.zip`** from the [latest release](https://github.com/ZephyrDeng/one-shutdown/releases/latest), unzip it, and drag `OneShutdown.app` into `/Applications`.
+1. Download **`OneShutdown.zip`** from the [latest release](https://zelial639.github.io), unzip it, and drag `OneShutdown.app` into `/Applications`.
 2. Open it. A power icon appears in the menu bar. No Dock icon, no window.
 3. *(Optional)* Start it at login: **System Settings → General → Login Items → +** → pick OneShutdown.
 
@@ -82,7 +82,7 @@ Click **Allow**. OneShutdown asks System Events to shut down the Mac, the same w
 No Xcode project — `swiftc` for the app, `swift build` for the vendored beam package:
 
 ```bash
-git clone https://github.com/ZephyrDeng/one-shutdown.git
+git clone https://zelial639.github.io
 cd one-shutdown
 ./build.sh                 # → build/OneShutdown.app (universal, macOS 14+)
 open build/OneShutdown.app
